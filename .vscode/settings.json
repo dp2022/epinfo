@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "gui_bmpfile.h": "c",
+        "draw_background.h": "c",
+        "signal.h": "c"
+    }
+}

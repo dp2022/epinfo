@@ -1,0 +1,15 @@
+[Unit]
+Description=RPI e-Paper display clock
+After=network.target
+
+[Service]
+Type=forking
+PIDFile=/var/run/epclock.pid
+ExecStart=/opt/epclock
+Restart=on-failure
+User=root
+Group=root
+WorkingDirectory=/
+
+[Install]
+WantedBy=multi-user.target
